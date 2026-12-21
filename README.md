@@ -3,45 +3,45 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=HariVarna&fontSize=60&fontColor=00fff2&animation=fadeIn&fontAlignY=38&desc=cybersecurity%20student%20%7C%20AI%20%26%20ML%20enthusiast&descAlignY=58&descAlign=50&descColor=a0a0ff" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFF2&center=true&vCenter=true&width=600&lines=Cybersecurity+Student+%F0%9F%94%90;AI+%26+ML+Enthusiast+%F0%9F%A4%96;Backend+Developer+in+Progress+%E2%9A%99%EF%B8%8F;Always+Curious.+Always+Building.+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFF2&center=true&vCenter=true&width=600&lines=Cybersecurity+Student;AI+%26+ML+Enthusiast;Backend+Developer+in+Progress;Always+Curious.+Always+Building." alt="Typing SVG" />
 </a>
 
 </div>
 
 ---
 
-## 🧠 About Me
+## About Me
 ````python
 class HariVarna:
     def __init__(self):
         self.name       = "Hari Varna"
         self.role       = "Cyber Student @ KGiSL Institute of Technology"
         self.focus      = ["Cybersecurity", "AI & ML", "Backend Development"]
-        self.currently  = "Curious to try new things 🔍"
-        self.learning   = "Backend Frameworks (Flask, FastAPI) ⚙️"
+        self.currently  = "Exploring new technologies and practical applications"
+        self.learning   = "Backend frameworks: Flask and FastAPI"
         self.ask_me     = ["Python", "AI/ML", "CTF Challenges", "Linux"]
 
     def hello(self):
-        return "Let's build something that matters. 💻"
+        return "Building practical solutions through continuous learning."
 ````
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 💬 Languages
+### Languages
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css&theme=dark" />
 </p>
 
-### ⚙️ Frameworks & Tools
+### Frameworks and Tools
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flask,fastapi,linux,git,github,vscode&theme=dark" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Statistics
 
 <div align="center">
 
@@ -57,7 +57,7 @@ class HariVarna:
 
 ---
 
-## 🐍 Contribution Snake
+## Contribution Activity
 
 <div align="center">
   <picture>
@@ -69,15 +69,15 @@ class HariVarna:
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| 🤟 [**SignFlow**](https://github.com/HariVarna/SignFlow_Landing_Page) | Real-time ASL recognition & captioning — An accessibility breakthrough technology that provides real-time sign language recognition and caption generation. | Python · Transformers · OpenCV · Gemini |
-| 🎨 [**String Art**](https://github.com/HariVarna/String_Art_App) | Algorithmic string art generator — turns images into nail-and-thread patterns using math | Python · OpenCV · NumPy |
-| ➗ [**Math Duel**](https://github.com/HariVarna/Math-Duel-for-Mathematics_Day-25) | Competitive math game built for Mathematics Day 2025 — real-time duels, timed challenges | HTML · CSS · JS |
+| [**SignFlow**](https://github.com/HariVarna/SignFlow_Landing_Page) | Real-time ASL recognition and captioning system designed to improve accessibility through sign language recognition and text generation. | Python · Transformers · OpenCV · Gemini |
+| [**String Art**](https://github.com/HariVarna/String_Art_App) | Algorithmic string art generator that converts images into nail-and-thread patterns using computational geometry. | Python · OpenCV · NumPy |
+| [**Math Duel**](https://github.com/HariVarna/Math-Duel-for-Mathematics_Day-25) | Competitive mathematics game developed for Mathematics Day 2025, featuring real-time matches and timed challenges. | HTML · CSS · JavaScript |
 ---
-## 🎵 Now Playing
+## Now Playing
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=313eujh26sddkzmrzq44vttq3tem&redirect=true">
@@ -90,7 +90,7 @@ class HariVarna:
 </p>
 ---
 
-## 🌐 Connect With Me
+## Connect
 
 <p align="center">
   <a href="https://linkedin.com/in/hari-varna-v-s-65b789355">
