@@ -86,7 +86,7 @@ class HariVarna:
 </p>
 
 <p align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31x47cbvoe4kyfr72esa7x3ciywi&unique=1&duration=1&album=1&username=id&footer=wave" alt="Spotify recently played" />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=313eujh26sddkzmrzq44vttq3tem&count=1&width=480&radius=25&time=0&avatar=0&explicit=0&album=1&footer=wave" alt="Spotify recently played" />
 </p>
 ---
 
