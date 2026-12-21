@@ -14,7 +14,7 @@
 ````python
 class HariVarna:
     def __init__(self):
-        self.name       = "Hari Varna"
+        self.name       = "Hari Varna VS"
         self.role       = "Cyber Student @ KGiSL Institute of Technology"
         self.focus      = ["Cybersecurity", "AI & ML", "Backend Development"]
         self.currently  = "Exploring new technologies and practical applications"
