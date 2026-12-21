@@ -22,7 +22,7 @@ class HariVarna:
         self.ask_me     = ["Python", "AI/ML", "CTF Challenges", "Linux"]
 
     def hello(self):
-        return "Building practical solutions through continuous learning."
+        return "Building practical solutions through continuous learning!"
 ````
 
 ---
@@ -77,7 +77,7 @@ class HariVarna:
 | [**String Art**](https://github.com/HariVarna/String_Art_App) | Algorithmic string art generator that converts images into nail-and-thread patterns using computational geometry. | Python · OpenCV · NumPy |
 | [**Math Duel**](https://github.com/HariVarna/Math-Duel-for-Mathematics_Day-25) | Competitive mathematics game developed for Mathematics Day 2025, featuring real-time matches and timed challenges. | HTML · CSS · JavaScript |
 ---
-## Now Playing
+## Now Playing:
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=313eujh26sddkzmrzq44vttq3tem&redirect=true">
