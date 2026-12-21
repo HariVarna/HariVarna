@@ -22,7 +22,7 @@ class HariVarna:
         self.ask_me     = ["Python", "AI/ML", "CTF Challenges", "Linux"]
 
     def hello(self):
-        return "Building practical solutions through continuous learning."
+        return "Building practical solutions through continuous learning!"
 ````
 
 ---
