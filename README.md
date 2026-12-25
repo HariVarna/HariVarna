@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=HariVarna&fontSize=60&fontColor=00fff2&animation=fadeIn&fontAlignY=38&desc=cybersecurity%20student%20%7C%20AI%20%26%20ML%20enthusiast&descAlignY=58&descAlign=50&descColor=a0a0ff" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFF2&center=true&vCenter=true&width=600&lines=Cybersecurity+Student;AI+%26+ML+Enthusiast;Backend+Developer+in+Progress;Always+Curious.+Always+Building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFF2&center=true&vCenter=true&width=600&lines=Cybersecurity+Student;Cloud+Security+Enthusiast;AI+%26+ML+Explorer;Open+Source+Explorer;Building+Practical+Projects;Always+Curious.+Always+Building." alt="Typing SVG" />
 </a>
 
 </div>
@@ -14,30 +14,16 @@
 ````python
 class HariVarna:
     def __init__(self):
-        self.name       = "Hari Varna VS"
-        self.role       = "Cyber Student @ KGiSL Institute of Technology"
-        self.focus      = ["Cybersecurity", "AI & ML", "Backend Development"]
-        self.currently  = "Exploring new technologies and practical applications"
-        self.learning   = "Backend frameworks: Flask and FastAPI"
-        self.ask_me     = ["Python", "AI/ML", "CTF Challenges", "Linux"]
+        self.name        = "Hari Varna VS"
+        self.role        = "1st Year B.E. CSE (Cyber Security) @ KGiSL Institute of Technology, Coimbatore"
+        self.focus       = ["Cybersecurity", "Cloud Security", "AI & ML"]
+        self.currently   = "Exploring cybersecurity concepts and building practical projects"
+        self.interests   = ["Security Research", "Linux & Open Source", "AI-Driven Solutions"]
+        self.ask_me      = ["Python", "Cybersecurity", "AI/ML", "Linux", "CTF Challenges"]
 
     def hello(self):
-        return "Building practical solutions through continuous learning!"
+        return "Always curious, always learning, and building practical solutions."
 ````
-
----
-
-## Tech Stack
-
-### Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css&theme=dark" />
-</p>
-
-### Frameworks and Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flask,fastapi,linux,git,github,vscode&theme=dark" />
-</p>
 
 ---
 
@@ -71,11 +57,12 @@ class HariVarna:
 
 ## Featured Projects
 
-| Project | Description | Stack |
-|--------|-------------|-------|
-| [**SignFlow**](https://github.com/HariVarna/SignFlow_Landing_Page) | Real-time ASL recognition and captioning system designed to improve accessibility through sign language recognition and text generation. | Python · Transformers · OpenCV · Gemini |
-| [**String Art**](https://github.com/HariVarna/String_Art_App) | Algorithmic string art generator that converts images into nail-and-thread patterns using computational geometry. | Python · OpenCV · NumPy |
-| [**Math Duel**](https://github.com/HariVarna/Math-Duel-for-Mathematics_Day-25) | Competitive mathematics game developed for Mathematics Day 2025, featuring real-time matches and timed challenges. | HTML · CSS · JavaScript |
+| Project | Description |
+|--------|-------------|
+| [**SignFlow**](https://github.com/HariVarna/SignFlow_Landing_Page) | Real-time ASL recognition and captioning system designed to improve accessibility through sign language recognition and text generation. |
+| [**String Art**](https://github.com/HariVarna/String_Art_App) | Algorithmic string art generator that converts images into nail-and-thread patterns using computational geometry. |
+| [**Math Duel**](https://github.com/HariVarna/Math-Duel-for-Mathematics_Day-25) | Competitive mathematics game developed for Mathematics Day 2025, featuring real-time matches and timed challenges. |
+
 ---
 ## Now Playing:
 
