@@ -11,19 +11,21 @@
 ---
 
 ## About Me
-````python
+
+```python
 class HariVarna:
     def __init__(self):
-        self.name        = "Hari Varna VS"
-        self.role        = "1st Year B.E. CSE (Cyber Security) @ KGiSL Institute of Technology, Coimbatore"
-        self.focus       = ["Cybersecurity", "Cloud Security", "AI & ML"]
-        self.currently   = "Exploring cybersecurity concepts and building practical projects"
-        self.interests   = ["Security Research", "Linux & Open Source", "AI-Driven Solutions"]
-        self.ask_me      = ["Python", "Cybersecurity", "AI/ML", "Linux", "CTF Challenges"]
+        self.name      = "Hari Varna VS"
+        self.degree    = "1st Year B.E. CSE (Cyber Security)"
+        self.college   = "KGiSL Institute of Technology, Coimbatore"
+        self.focus     = ["Cybersecurity", "Cloud Security", "AI & ML"]
+        self.currently = "Exploring cybersecurity & building practical projects"
+        self.interests = ["Security Research", "Linux & Open Source", "AI"]
+        self.ask_me    = ["Python", "Cybersecurity", "AI/ML", "Linux", "CTFs"]
 
     def hello(self):
         return "Always curious, always learning, and building practical solutions."
-````
+```
 
 ---
 
@@ -47,9 +49,9 @@ class HariVarna:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/HariVarna/HariVarna/blob/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/HariVarna/HariVarna/blob/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://github.com/HariVarna/HariVarna/blob/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HariVarna/HariVarna/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HariVarna/HariVarna/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/HariVarna/HariVarna/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
 
